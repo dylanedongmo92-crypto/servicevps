@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Obtenir VPS - servicevps.com</title>
+    <link rel="stylesheet" href="vps.css">
+</head>
+<body>
+
+<h1 class="title">Obtenir votre VPS</h1>
+
+<div class="container">
+
+    <!-- PAIEMENT -->
+    <div id="paymentSection">
+        <h2>Paiement requis</h2>
+        <p>Montant : <strong>500 FCFA</strong></p>
+
+        <p>Composez : <strong>*126#</strong></p>
+        <p>Envoyez au numéro : <strong>653674760</strong></p>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/653674760?text=Bonjour%20j'ai%20payé%20500f%20pour%20un%20VPS"
+           target="_blank">
+           <button>Envoyer preuve de paiement</button>
+        </a>
+
+        <h3>Entrez le code reçu après validation</h3>
+
+        <input type="text" id="codeInput" placeholder="Code secret">
+        <button id="validateBtn">Valider</button>
+
+        <p id="errorMsg" class="error hidden">
+            ❌ Code incorrect ou paiement non validé
+        </p>
+    </div>
+
+    <!-- SECTION VPS -->
+    <div id="vpsSection" class="hidden">
+        <h2>Votre VPS</h2>
+
+        <div class="vps-box">
+            <p id="vpsData"></p>
+        </div>
+
+        <h3>Comment utiliser</h3>
+        <p id="vpsGuide"></p>
+
+        <p class="thanks">Merci d'avoir utilisé servicevps.com</p>
+    </div>
+
+</div>
+
+<script src="vps.js"></script>
+
+</body>
+</html>

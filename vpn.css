@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f2027;
+    color: white;
+}
+
+.title {
+    text-align: center;
+    padding: 20px;
+}
+
+.vpn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.vpn-card {
+    background: #203a43;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.vpn-card h2 {
+    margin-bottom: 10px;
+}
+
+.vpn-card p {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    background: #00c6ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0072ff;
+}

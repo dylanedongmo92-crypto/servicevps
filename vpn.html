@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Choisir un VPN - servicevps.com</title>
+    <link rel="stylesheet" href="vpn.css">
+</head>
+<body>
+
+<h1 class="title">Choisissez votre VPN</h1>
+
+<div class="vpn-container">
+
+    <!-- Dark Tunnel -->
+    <div class="vpn-card">
+        <h2>Dark Tunnel (SIM MTN)</h2>
+        <p>Dark Tunnel permet de créer une connexion VPN sécurisée en utilisant des serveurs SSH pour contourner les restrictions internet.</p>
+        <button onclick="goTo('dark')">Obtenir un VPS</button>
+    </div>
+
+    <!-- HTTP Custom -->
+    <div class="vpn-card">
+        <h2>HTTP Custom</h2>
+        <p>HTTP Custom est un VPN basé sur SSH et HTTP permettant de naviguer anonymement et de contourner les limitations réseau.</p>
+        <button onclick="goTo('http')">Obtenir un VPS</button>
+    </div>
+
+    <!-- SocksIP -->
+    <div class="vpn-card">
+        <h2>SocksIP</h2>
+        <p>SocksIP Tunnel utilise le protocole SOCKS pour créer une connexion sécurisée et rapide vers internet.</p>
+        <button onclick="goTo('socks')">Obtenir un VPS</button>
+    </div>
+
+    <!-- LinkLayer -->
+    <div class="vpn-card">
+        <h2>LinkLayer (SIM Orange)</h2>
+        <p>LinkLayer permet d'établir une connexion VPN stable en utilisant des configurations personnalisées adaptées au réseau Orange.</p>
+        <button onclick="goTo('link')">Obtenir un VPS</button>
+    </div>
+
+</div>
+
+<script src="vpn.js"></script>
+
+</body>
+</html>

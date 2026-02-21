@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f2027;
+    color: white;
+    text-align: center;
+}
+
+.title {
+    padding: 20px;
+}
+
+.container {
+    padding: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    background: #00c6ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #0072ff;
+}
+
+.hidden {
+    display: none;
+}
+
+.vps-box {
+    background: #203a43;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 90%;
+}
+
+.error {
+    color: red;
+    margin-top: 20px;
+}
+
+.thanks {
+    margin-top: 30px;
+    font-weight: bold;
+}
